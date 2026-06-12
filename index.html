@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bushra F | Portfolio</title>
+  <meta name="description" content="Bushra F — B.Tech AI & Data Science student at REVA University. Aspiring coder, designer, and tech enthusiast. Explore my portfolio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=VT323&family=Press+Start+2P&family=Quicksand:wght@400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Floating background elements -->
+  <div class="bg-floaties" aria-hidden="true">
+    <span class="floatie" style="--delay:0s; --x:5%; --size:18px;">🐾</span>
+    <span class="floatie" style="--delay:1.2s; --x:15%; --size:14px;">✿</span>
+    <span class="floatie" style="--delay:2.5s; --x:28%; --size:20px;">🐾</span>
+    <span class="floatie" style="--delay:0.7s; --x:42%; --size:12px;">♪</span>
+    <span class="floatie" style="--delay:3.1s; --x:55%; --size:16px;">🐾</span>
+    <span class="floatie" style="--delay:1.8s; --x:68%; --size:22px;">✿</span>
+    <span class="floatie" style="--delay:0.3s; --x:80%; --size:15px;">🐾</span>
+    <span class="floatie" style="--delay:4.0s; --x:92%; --size:13px;">♪</span>
+    <span class="floatie" style="--delay:2.2s; --x:35%; --size:11px;">🌙</span>
+    <span class="floatie" style="--delay:3.5s; --x:75%; --size:19px;">🌙</span>
+  </div>
+
+  <!-- Grain overlay -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="cat-icon">🐱</span>
+      <span class="nav-brand">bushra.f</span>
+    </div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#home" class="nav-link active" id="nav-home">home</a></li>
+      <li><a href="#about" class="nav-link" id="nav-about">about</a></li>
+      <li><a href="#skills" class="nav-link" id="nav-skills">skills</a></li>
+      <li><a href="#experience" class="nav-link" id="nav-experience">xp</a></li>
+      <li><a href="#education" class="nav-link" id="nav-education">edu</a></li>
+      <li><a href="#awards" class="nav-link" id="nav-awards">awards</a></li>
+      <li><a href="#contact" class="nav-link" id="nav-contact">contact</a></li>
+    </ul>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">☰</button>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <div class="hero-text">
+        <div class="pixel-badge">✦ available for opportunities ✦</div>
+        <h1 class="hero-name">Bushra <span class="accent">F.</span></h1>
+        <p class="hero-title typewriter" id="typewriter"></p>
+        <p class="hero-sub">B.Tech AI & Data Science · REVA University · Bengaluru 🌸</p>
+        <div class="hero-btns">
+          <a href="#contact" class="btn btn-primary" id="hero-contact-btn">say hello 🐱</a>
+          <a href="#about" class="btn btn-ghost" id="hero-about-btn">explore ↓</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="cat-widget" id="cat-widget">
+          <img src="lofi_cat.png" alt="Lo-fi cat mascot" class="cat-img" id="cat-mascot" />
+          <div class="speech-bubble" id="speech-bubble">
+            <span id="speech-text">meow~ welcome! ♪</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Scroll indicator -->
+    <div class="scroll-hint" aria-hidden="true">scroll down ↓</div>
+  </section>
+
+  <!-- FLOATING WIDGETS -->
+  <div class="floating-widgets" aria-hidden="true">
+    <!-- Music widget -->
+    <div class="widget music-widget" id="music-widget">
+      <div class="widget-header">🎵 now vibing</div>
+      <div class="music-info">
+        <div class="music-disc" id="music-disc"></div>
+        <div class="music-text">
+          <div class="music-title">lo-fi beats</div>
+          <div class="music-artist">study mode 📚</div>
+        </div>
+      </div>
+      <div class="music-bar">
+        <div class="music-progress" id="music-progress"></div>
+      </div>
+    </div>
+
+    <!-- Clock widget -->
+    <div class="widget clock-widget" id="clock-widget">
+      <div class="widget-header">🌙 bengaluru time</div>
+      <div class="clock-time" id="clock-time">--:--</div>
+      <div class="clock-date" id="clock-date">---</div>
+    </div>
+
+    <!-- Mood widget -->
+    <div class="widget mood-widget" id="mood-widget">
+      <div class="widget-header">😸 current mood</div>
+      <div class="mood-display" id="mood-display">coding & caffeinated ☕</div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title"><span class="pixel-dot">◆</span> about me</h2>
+      <div class="about-grid">
+        <div class="about-card glass-card">
+          <div class="about-intro">
+            <p>
+              Hey there! I'm <strong>Bushra</strong> — an aspiring coder with a big passion for learning new technologies and building things that matter. 🌸
+            </p>
+            <p>
+              I'm an enthusiastic and articulate communicator who thrives on stage and loves contributing to extracurriculars. I lead with empathy, ensuring every voice is heard and every team member feels valued.
+            </p>
+            <p>
+              Over the years I've built a diverse skill set that keeps me constantly evolving — from coding and design to esports management and fashion!
+            </p>
+          </div>
+          <div class="about-tags">
+            <span class="tag">🎤 Emcee</span>
+            <span class="tag">👗 Designer</span>
+            <span class="tag">🎮 Esports</span>
+            <span class="tag">💻 Coder</span>
+            <span class="tag">🤖 AI Enthusiast</span>
+            <span class="tag">🌸 Creative</span>
+          </div>
+        </div>
+        <div class="about-stats">
+          <div class="stat-card glass-card" id="stat-1">
+            <div class="stat-num">2025</div>
+            <div class="stat-label">started B.Tech</div>
+          </div>
+          <div class="stat-card glass-card" id="stat-2">
+            <div class="stat-num">4+</div>
+            <div class="stat-label">certifications</div>
+          </div>
+          <div class="stat-card glass-card" id="stat-3">
+            <div class="stat-num">2</div>
+            <div class="stat-label">active roles</div>
+          </div>
+          <div class="stat-card glass-card" id="stat-4">
+            <div class="stat-num">∞</div>
+            <div class="stat-label">curiosity</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="section-title"><span class="pixel-dot">◆</span> skills & vibes</h2>
+      <div class="skills-grid">
+
+        <div class="skill-category glass-card" id="skill-tech">
+          <h3 class="skill-cat-title">💻 technical</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <span class="skill-name">C Programming</span>
+              <div class="skill-bar"><div class="skill-fill" style="--width: 70%"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">SQL</span>
+              <div class="skill-bar"><div class="skill-fill" style="--width: 65%"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">UI/UX Design</span>
+              <div class="skill-bar"><div class="skill-fill" style="--width: 60%"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Generative AI</span>
+              <div class="skill-bar"><div class="skill-fill" style="--width: 55%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" id="skill-soft">
+          <h3 class="skill-cat-title">🌸 soft skills</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <span class="skill-name">Public Speaking / Emcee</span>
+              <div class="skill-bar"><div class="skill-fill" style="--width: 92%"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Team Leadership</span>
+              <div class="skill-bar"><div class="skill-fill" style="--width: 85%"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Multitasking</span>
+              <div class="skill-bar"><div class="skill-fill" style="--width: 88%"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Event Management</span>
+              <div class="skill-bar"><div class="skill-fill" style="--width: 80%"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category glass-card" id="skill-creative">
+          <h3 class="skill-cat-title">🎨 creative</h3>
+          <div class="skill-items">
+            <div class="skill-item">
+              <span class="skill-name">Fashion Design</span>
+              <div class="skill-bar"><div class="skill-fill" style="--width: 78%"></div></div>
+            </div>
+            <div class="skill-item">
+              <span class="skill-name">Esports Operations</span>
+              <div class="skill-bar"><div class="skill-fill" style="--width: 82%"></div></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section" id="experience">
+    <div class="container">
+      <h2 class="section-title"><span class="pixel-dot">◆</span> experience</h2>
+      <div class="timeline">
+
+        <div class="timeline-item" id="xp-1">
+          <div class="timeline-dot">🐱</div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <h3>Designer</h3>
+              <span class="timeline-badge">current</span>
+            </div>
+            <div class="timeline-company">The Narcissa</div>
+            <div class="timeline-date">📅 March 2026 – Present · 4 months</div>
+            <p class="timeline-desc">
+              Working as a designer at The Narcissa, bringing creative vision to life through fashion and aesthetic design projects.
+            </p>
+            <div class="timeline-tags">
+              <span class="tag small">👗 Fashion</span>
+              <span class="tag small">🎨 Design</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item" id="xp-2">
+          <div class="timeline-dot">🎮</div>
+          <div class="timeline-content glass-card">
+            <div class="timeline-header">
+              <h3>League Operations – Valorant</h3>
+              <span class="timeline-badge">current</span>
+            </div>
+            <div class="timeline-company">FACE – REVA University (Revarena Club)</div>
+            <div class="timeline-date">📅 October 2025 – Present · 9 months</div>
+            <p class="timeline-desc">
+              Organization and management of Valorant esports operations at the Revarena club at REVA University — coordinating tournaments, teams, and events.
+            </p>
+            <div class="timeline-tags">
+              <span class="tag small">🎮 Esports</span>
+              <span class="tag small">🏆 Valorant</span>
+              <span class="tag small">📋 Operations</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <h2 class="section-title"><span class="pixel-dot">◆</span> education</h2>
+      <div class="edu-grid">
+
+        <div class="edu-card glass-card" id="edu-1">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-info">
+            <h3>B.Tech – AI & Data Science</h3>
+            <div class="edu-school">REVA University</div>
+            <div class="edu-specialization">Computer Science Engineering</div>
+            <div class="edu-date">📅 September 2025 – July 2029</div>
+          </div>
+          <div class="edu-level current-badge">in progress</div>
+        </div>
+
+        <div class="edu-card glass-card" id="edu-2">
+          <div class="edu-icon">📚</div>
+          <div class="edu-info">
+            <h3>Mathematics & Computer Science</h3>
+            <div class="edu-school">New Horizon Pre-University College</div>
+            <div class="edu-date">📅 June 2023 – May 2025</div>
+          </div>
+          <div class="edu-level">PUC</div>
+        </div>
+
+        <div class="edu-card glass-card" id="edu-3">
+          <div class="edu-icon">🏫</div>
+          <div class="edu-info">
+            <h3>Secondary School (10th)</h3>
+            <div class="edu-school">Gopalan National School</div>
+            <div class="edu-date">📅 June 2012 – April 2023</div>
+          </div>
+          <div class="edu-level">SSLC</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- AWARDS -->
+  <section class="section" id="awards">
+    <div class="container">
+      <h2 class="section-title"><span class="pixel-dot">◆</span> honors & awards</h2>
+      <div class="awards-grid">
+
+        <div class="award-card glass-card" id="award-1">
+          <div class="award-icon">🤖</div>
+          <div class="award-title">Generative AI Mastermind Course</div>
+          <div class="award-type">certification</div>
+        </div>
+
+        <div class="award-card glass-card" id="award-2">
+          <div class="award-icon">⚡</div>
+          <div class="award-title">Hack/Sprint Participation Certificate</div>
+          <div class="award-type">hackathon</div>
+        </div>
+
+        <div class="award-card glass-card" id="award-3">
+          <div class="award-icon">💡</div>
+          <div class="award-title">Entrepreneurship Course</div>
+          <div class="award-type">certification</div>
+        </div>
+
+        <div class="award-card glass-card" id="award-4">
+          <div class="award-icon">🗃️</div>
+          <div class="award-title">SQL Fundamentals Course</div>
+          <div class="award-type">certification</div>
+        </div>
+
+        <div class="award-card glass-card" id="award-5">
+          <div class="award-icon">🎨</div>
+          <div class="award-title">UI/UX Webinar Completion</div>
+          <div class="award-type">certification</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <h2 class="section-title"><span class="pixel-dot">◆</span> say hello 🐾</h2>
+      <div class="contact-wrapper">
+        <div class="contact-card glass-card" id="contact-card">
+          <div class="contact-cat">🐱</div>
+          <p class="contact-msg">
+            I'm always happy to connect, collaborate, or just chat!<br />
+            Drop me a message anytime~ <span class="accent">nyaa ♪</span>
+          </p>
+          <div class="contact-links">
+            <a href="mailto:bushrasaits@outlook.com" class="contact-link" id="email-link">
+              <span class="contact-icon">📧</span>
+              <span>bushrasaits@outlook.com</span>
+            </a>
+            <a href="https://www.linkedin.com/in/bushraf-4230ba372" target="_blank" rel="noopener noreferrer" class="contact-link" id="linkedin-link">
+              <span class="contact-icon">💼</span>
+              <span>linkedin.com/in/bushraf-4230ba372</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">🐱 bushra.f</div>
+      <p class="footer-copy">crafted with lots of ☕ & 🐾 · 2026</p>
+      <p class="footer-pix">made with lo-fi vibes & lavender dreams</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
