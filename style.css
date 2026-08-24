@@ -753,6 +753,11 @@ body {
   border-radius: 99px;
 }
 
+.timeline-badge[data-type="internship"],
+.timeline-item:has(.timeline-badge:not(:empty)) .timeline-badge:not(:contains('current')) {
+  background: linear-gradient(135deg, var(--accent3), #5bbdbd);
+}
+
 .timeline-company {
   font-family: var(--font-mono);
   font-size: 0.82rem;
