@@ -4,12 +4,12 @@
 
 /* ---- TYPEWRITER ---- */
 const phrases = [
-  "aspiring coder 💻",
-  "AI & data science student 🤖",
-  "emcee & storyteller 🎤",
-  "fashion designer 👗",
-  "esports operator 🎮",
-  "creative soul 🌸"
+  "AI & Data Science Student 🤖",
+  "aspiring full stack developer 💻",
+  "orator & anchor 🎤",
+  "open source contributor 🌐",
+  "designer & curator 🎨",
+  "valorant league operations 🎮"
 ];
 
 let phraseIdx = 0;

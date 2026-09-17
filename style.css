@@ -580,6 +580,24 @@ body {
   color: var(--accent);
 }
 
+.about-toolkit {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  background: rgba(180, 150, 220, 0.1);
+  border: 1px dashed var(--purple-border);
+  padding: 14px 18px;
+  border-radius: var(--radius-sm);
+  color: var(--text);
+}
+
+.about-toolkit strong {
+  color: var(--lavender-deep);
+}
+
 .about-tags {
   display: flex;
   flex-wrap: wrap;
